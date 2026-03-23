@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.recipebook.vm.RecipeBookViewModelTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-03-21T13:08:36.903Z" hostname="MacBook-Pro-1.local" time="0.018">
+  <properties/>
+  <testcase name="searchMeals_failure_setsSearchError" classname="com.example.recipebook.vm.RecipeBookViewModelTest" time="0.01"/>
+  <testcase name="searchMeals_withEmptyApiResponse_marksCompletedSearchWithoutResults" classname="com.example.recipebook.vm.RecipeBookViewModelTest" time="0.001"/>
+  <testcase name="loadRecipe_success_updatesSelectedRecipe" classname="com.example.recipebook.vm.RecipeBookViewModelTest" time="0.001"/>
+  <testcase name="searchMeals_withBlankQuery_setsSearchError" classname="com.example.recipebook.vm.RecipeBookViewModelTest" time="0.0"/>
+  <testcase name="retryLoadRecipe_afterFailure_loadsSuccessfully" classname="com.example.recipebook.vm.RecipeBookViewModelTest" time="0.002"/>
+  <testcase name="initialState_hasCorrectDefaults" classname="com.example.recipebook.vm.RecipeBookViewModelTest" time="0.0"/>
+  <testcase name="searchMeals_success_updatesSearchResults" classname="com.example.recipebook.vm.RecipeBookViewModelTest" time="0.001"/>
+  <testcase name="loadRecipe_failure_setsRecipeError" classname="com.example.recipebook.vm.RecipeBookViewModelTest" time="0.001"/>
+  <testcase name="toggleFavourite_addsAndRemovesMeal" classname="com.example.recipebook.vm.RecipeBookViewModelTest" time="0.001"/>
+  <testcase name="clearSelection_resetsRecipeState" classname="com.example.recipebook.vm.RecipeBookViewModelTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
