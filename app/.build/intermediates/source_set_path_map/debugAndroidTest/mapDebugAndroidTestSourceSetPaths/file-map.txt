@@ -1,0 +1,31 @@
+com.example.recipebook.test.app-lifecycle-viewmodel-ktx-2.10.0-0 /Users/a1/.gradle/caches/8.13/transforms/0a6f062633f93ecbee48537305e8a225/transformed/lifecycle-viewmodel-ktx-2.10.0/res
+com.example.recipebook.test.app-savedstate-1 /Users/a1/.gradle/caches/8.13/transforms/160c10b6a6fc907a8352248aee507da7/transformed/savedstate/res
+com.example.recipebook.test.app-activity-compose-1.12.1-2 /Users/a1/.gradle/caches/8.13/transforms/27ca80398ad6f78653b6a1956d6489ac/transformed/activity-compose-1.12.1/res
+com.example.recipebook.test.app-profileinstaller-1.4.0-3 /Users/a1/.gradle/caches/8.13/transforms/2bc12bfb28520df8fc41948643c208bb/transformed/profileinstaller-1.4.0/res
+com.example.recipebook.test.app-lifecycle-viewmodel-4 /Users/a1/.gradle/caches/8.13/transforms/2c70aa800377418580934c23793f84f6/transformed/lifecycle-viewmodel/res
+com.example.recipebook.test.app-ui-graphics-release-5 /Users/a1/.gradle/caches/8.13/transforms/3b7fff7120255b0929c58597e139b734/transformed/ui-graphics-release/res
+com.example.recipebook.test.app-core-1.7.0-6 /Users/a1/.gradle/caches/8.13/transforms/542d8615117765832677746eb2c46d20/transformed/core-1.7.0/res
+com.example.recipebook.test.app-startup-runtime-1.1.1-7 /Users/a1/.gradle/caches/8.13/transforms/597bc4c2965efdfe356d7bc72e903e60/transformed/startup-runtime-1.1.1/res
+com.example.recipebook.test.app-ui-release-8 /Users/a1/.gradle/caches/8.13/transforms/66e361a4979d3a7d50b3174a60766b1d/transformed/ui-release/res
+com.example.recipebook.test.app-core-ktx-1.17.0-9 /Users/a1/.gradle/caches/8.13/transforms/67c012432cd5c58217447054bce46d29/transformed/core-ktx-1.17.0/res
+com.example.recipebook.test.app-core-runtime-2.2.0-10 /Users/a1/.gradle/caches/8.13/transforms/6896bad986df3b5f0c3277f8eb4952e5/transformed/core-runtime-2.2.0/res
+com.example.recipebook.test.app-core-1.17.0-11 /Users/a1/.gradle/caches/8.13/transforms/6f7f33776b7dc6c8eeb3fabed646ec0f/transformed/core-1.17.0/res
+com.example.recipebook.test.app-activity-ktx-1.12.1-12 /Users/a1/.gradle/caches/8.13/transforms/817b48a922392adb1f74deebc6ba4291/transformed/activity-ktx-1.12.1/res
+com.example.recipebook.test.app-core-viewtree-1.0.0-13 /Users/a1/.gradle/caches/8.13/transforms/837d6e83d4ff535e9697e3a94dfa2943/transformed/core-viewtree-1.0.0/res
+com.example.recipebook.test.app-ui-test-release-14 /Users/a1/.gradle/caches/8.13/transforms/8415c9dac51e62b09e14655b5a3ef76a/transformed/ui-test-release/res
+com.example.recipebook.test.app-emoji2-1.4.0-15 /Users/a1/.gradle/caches/8.13/transforms/9491494145305af9612d3d0ca3aea068/transformed/emoji2-1.4.0/res
+com.example.recipebook.test.app-activity-1.12.1-16 /Users/a1/.gradle/caches/8.13/transforms/9a681af2dc0fdd40ed00927f182fb0e3/transformed/activity-1.12.1/res
+com.example.recipebook.test.app-customview-poolingcontainer-1.0.0-17 /Users/a1/.gradle/caches/8.13/transforms/9c97dab44285e8ff4682fb01e31df5c8/transformed/customview-poolingcontainer-1.0.0/res
+com.example.recipebook.test.app-lifecycle-process-2.10.0-18 /Users/a1/.gradle/caches/8.13/transforms/9fd3e8437b2b4a1d810e304d59e993f8/transformed/lifecycle-process-2.10.0/res
+com.example.recipebook.test.app-graphics-path-1.0.1-19 /Users/a1/.gradle/caches/8.13/transforms/a41cc3574ef1e91de9f247e62706ac80/transformed/graphics-path-1.0.1/res
+com.example.recipebook.test.app-annotation-experimental-1.4.1-20 /Users/a1/.gradle/caches/8.13/transforms/bcbe3436e7d68ae96c40f8e126c455b3/transformed/annotation-experimental-1.4.1/res
+com.example.recipebook.test.app-savedstate-ktx-1.4.0-21 /Users/a1/.gradle/caches/8.13/transforms/c8d4eb7284aaa43626a36caa04dbd35e/transformed/savedstate-ktx-1.4.0/res
+com.example.recipebook.test.app-lifecycle-runtime-22 /Users/a1/.gradle/caches/8.13/transforms/ce14bef13a12f9ea1ec71b76d84d5812/transformed/lifecycle-runtime/res
+com.example.recipebook.test.app-navigationevent-23 /Users/a1/.gradle/caches/8.13/transforms/d460857dff1fa7ef506948cc29e61a03/transformed/navigationevent/res
+com.example.recipebook.test.app-tracing-1.2.0-24 /Users/a1/.gradle/caches/8.13/transforms/f29470aa64be12c9b16a469e3c0d99e0/transformed/tracing-1.2.0/res
+com.example.recipebook.test.app-lifecycle-livedata-core-2.10.0-25 /Users/a1/.gradle/caches/8.13/transforms/f8ed89a116bf8b055b202c445c37f3e0/transformed/lifecycle-livedata-core-2.10.0/res
+com.example.recipebook.test.app-androidTest-26 /Users/a1/Desktop/android_vuz1/Архив 3/app/build/generated/res/resValues/androidTest/debug
+com.example.recipebook.test.app-updated_navigation_xml-27 /Users/a1/Desktop/android_vuz1/Архив 3/app/build/generated/updated_navigation_xml/debugAndroidTest
+com.example.recipebook.test.app-mergeDebugAndroidTestResources-28 /Users/a1/Desktop/android_vuz1/Архив 3/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+com.example.recipebook.test.app-mergeDebugAndroidTestResources-29 /Users/a1/Desktop/android_vuz1/Архив 3/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+com.example.recipebook.test.app-debugAndroidTest-30 /Users/a1/Desktop/android_vuz1/Архив 3/app/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources
