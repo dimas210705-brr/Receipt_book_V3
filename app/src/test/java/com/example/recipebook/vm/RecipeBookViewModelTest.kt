@@ -150,15 +150,30 @@ class RecipeBookViewModelTest {
 
         vm.loadRecipe(42)
         advanceWork()
+
         assertNotNull(vm.uiState.recipeError)
+        assertNull(vm.uiState.selectedRecipe)
+        assertFalse(vm.uiState.isRecipeLoading)
+        val callsAfterError = fakeApi.getRecipeInfoCallCount
+        assertTrue("loadRecipe must have called API", callsAfterError > 0)
 
         fakeApi.shouldThrow = false
         fakeApi.recipeInfoResponse = sampleRecipeInfoResponse(id = 42)
         fakeApi.instructionsResponse = sampleInstructionsResponse()
 
         vm.retryLoadRecipe()
+
+        assertTrue("retry must set isRecipeLoading", vm.uiState.isRecipeLoading)
+        assertNull("retry must clear recipeError", vm.uiState.recipeError)
+        assertNull("recipe must be null while loading", vm.uiState.selectedRecipe)
+
         advanceWork()
 
+        assertTrue(
+            "retry must trigger a new API call",
+            fakeApi.getRecipeInfoCallCount > callsAfterError
+        )
+        assertFalse(vm.uiState.isRecipeLoading)
         assertNull(vm.uiState.recipeError)
         assertNotNull(vm.uiState.selectedRecipe)
         assertEquals(42, vm.uiState.selectedRecipe!!.id)
@@ -225,6 +240,8 @@ class FakeMealApi : MealApi {
     var recipeInfoResponse: RecipeInformationResponse? = null
     var instructionsResponse: List<AnalyzedInstructionResponse> = emptyList()
     var shouldThrow = false
+    var getRecipeInfoCallCount = 0
+    var getInstructionsCallCount = 0
 
     override suspend fun searchMeals(query: String): MealSearchResponse {
         if (shouldThrow) throw RuntimeException("Network error")
@@ -232,11 +249,13 @@ class FakeMealApi : MealApi {
     }
 
     override suspend fun getRecipeInformation(id: Int): RecipeInformationResponse {
+        getRecipeInfoCallCount++
         if (shouldThrow) throw RuntimeException("Network error")
         return recipeInfoResponse ?: throw RuntimeException("Not found")
     }
 
     override suspend fun getAnalyzedInstructions(id: Int): List<AnalyzedInstructionResponse> {
+        getInstructionsCallCount++
         if (shouldThrow) throw RuntimeException("Network error")
         return instructionsResponse
     }

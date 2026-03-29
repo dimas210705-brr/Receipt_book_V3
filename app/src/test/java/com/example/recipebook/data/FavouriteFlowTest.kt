@@ -57,12 +57,20 @@ class FavouriteFlowTest {
             repo.observeFavourites().collect { emissions.add(it) }
         }
 
+        assertEquals("initial empty emission", 1, emissions.size)
+        assertTrue(emissions[0].isEmpty())
+
         repo.addToFavourites(Meal(id = 1, title = "Pasta", image = "img.jpg"))
+
+        assertEquals("emission after first insert", 2, emissions.size)
+        assertEquals(1, emissions[1].size)
+        assertEquals("Pasta", emissions[1][0].title)
+
         repo.addToFavourites(Meal(id = 1, title = "Pasta Updated", image = "img.jpg"))
 
-        val lastEmission = emissions.last()
-        assertEquals(1, lastEmission.size)
-        assertEquals("Pasta Updated", lastEmission[0].title)
+        assertEquals("emission after duplicate insert", 3, emissions.size)
+        assertEquals(1, emissions[2].size)
+        assertEquals("Pasta Updated", emissions[2][0].title)
 
         collectJob.cancel()
     }
